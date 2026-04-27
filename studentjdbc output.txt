@@ -1,0 +1,12 @@
+1.Add Student 2.View Students
+1
+ID: 4
+Name: jkl
+Course: cs
+Student Inserted
+
+
+1.Add Student 2.View Students
+2
+1 asd java
+4 jkl cs
